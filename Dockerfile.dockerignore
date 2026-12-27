@@ -1,0 +1,14 @@
+**
+!obs-tls/
+!obs-tls/pom.xml
+!obs-tls/src/
+!obs-tls/src/**
+!obs-document-service/
+!obs-document-service/pom.xml
+!obs-document-service/src/
+!obs-document-service/src/**
+**/target/
+**/.git/
+**/.env*
+**/*.key
+**/*.pem
